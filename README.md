@@ -94,35 +94,6 @@ const vishnu = {
 
 <br>
 
-<!--START_SECTION:waka-->
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                315 commits         █████░░░░░░░░░░░░░░░░░░░░   18.29 % 
-🌆 Daytime                578 commits         ████████░░░░░░░░░░░░░░░░░   33.57 % 
-🌃 Evening                645 commits         █████████░░░░░░░░░░░░░░░░   37.46 % 
-🌙 Night                  184 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Kolkata
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-
-<!--END_SECTION:waka-->
-
 ## I Work on :
 
 
